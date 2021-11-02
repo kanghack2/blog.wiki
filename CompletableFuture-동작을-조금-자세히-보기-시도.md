@@ -4,15 +4,15 @@
 
 ### 쓰게 된 배경
 * 실제 서비스에서 저를 포함한 개발자 분들이 병렬처리를 위해 CompletableFuture 를 사용했던 방식들에 대해 분석을 해보았습니다.
-**  결론은 "기존에 쓰던 대로 쓰면 문제 없다"입니다 ㅎㅎ
+   *   결론은 "기존에 쓰던 대로 쓰면 문제 없다"입니다 ㅎㅎ
 * 더 좋은 사용 방법도 있을 것 같은데 찾아보질 못해서 ㅠㅠ 
 
 ### CompletableFuture 설명
 * 비동기 병렬 처리 등을 수행할때 사용
 * 여러가지 병렬 처리를 위한 다양한 메소드가 제공됨.
 * 그냥 스레드를 직접 만들어 사용할때보다 편리함
-** 실행 방법
-** 결과 처리
+   * 실행 방법
+   * 결과 처리
 
 ### supplyAsync 동작으로 보는 CompletableFuture 동작 
 추측성 내용도 있습니다. 틀리거나 정확한 내용이 확인 되시면 언제든지 수정 등을 해주시면 감사하겠습니다 ^^;
@@ -79,7 +79,7 @@ static final class AsyncSupply<T> extends ForkJoinTask<Void>
 
 Supplier 동작의 결과를 대상이 되는 CompletableFuture 에 집어 넣는 것으로 보임
 * (심화) completeValue 내 동작의 UNSAFE 설명
-** https://www.manty.co.kr/bbs/detail/develop?id=77
+   * https://www.manty.co.kr/bbs/detail/develop?id=77
 * postComplete() 은 result 처리 완료시 트리거를 하기 위해 호출하는 것으로 보임 → "작업 완료됨!"
 
 
@@ -185,7 +185,7 @@ protected Object doSubmit(Callable<Object> task, AsyncTaskExecutor executor, Cla
 return ((Future<?>) result).get();
 동작에서 작업을 수행하고 결과가 CompletableFuture로 들어가게됨
 * @Async 메소드의 리턴을 CompletableFuture 로 하는건 일종의 Wrapping 기능으로만 이용되는 것으로 보여짐
-** ComletableFuture 클래스 분기 처리 하려고
+   * ComletableFuture 클래스 분기 처리 하려고
 
 
 
@@ -274,7 +274,7 @@ protected String getExecutorQualifier(Method method) {
 ```
 
 * CompletableFuture.completedFuture(원하는 동작)
-** 매개변수로 넣은 결과를 CompletableFuture 형태로 받음
+   * 매개변수로 넣은 결과를 CompletableFuture 형태로 받음
 ``` java
 /**
  * Returns a new CompletableFuture that is already completed with
@@ -289,4 +289,4 @@ public static <U> CompletableFuture<U> completedFuture(U value) {
 }
 ```
 
-** 코드만 보자면 completedFuture() 동작만으론 비동기 처리 그런거 없음 그냥 CompletableFuture 형태로 결과값 셋팅하고 받는거.
+   * 코드만 보자면 completedFuture() 동작만으론 비동기 처리 그런거 없음 그냥 CompletableFuture 형태로 결과값 셋팅하고 받는거.
