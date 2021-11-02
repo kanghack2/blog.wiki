@@ -39,9 +39,8 @@ static <U> CompletableFuture<U> asyncSupplyStage(Executor e,
 }
 ```
 
-### e.execute(new AsyncSupply<U>(CompletableFuture d, Supplier<U> f));
-
-asyncSupply 를 통해서 리턴되는 값이 CompletableFuture 인데 그 변수가 병렬로 동작 시키려는 스레드의 변수로도 들어감
+* e.execute(new AsyncSupply<U>(CompletableFuture d, Supplier<U> f));
+   * asyncSupply 를 통해서 리턴되는 값이 CompletableFuture 인데 그 변수가 병렬로 동작 시키려는 스레드의 변수로도 들어감
 
 
 ### AsyncSupply.run()
