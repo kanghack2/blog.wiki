@@ -13,7 +13,15 @@
 * 그냥 스레드를 직접 만들어 사용할때보다 편리함
    * 실행 방법
    * 결과 처리
-   
+
+### 스프링에서 비동기 처리 구현시 활용 방법
+* 이건 구글링 검색하면 잘나옴
+  * 일단 ThreadPoolTaskExecutor를 스프링빈으로 만듬
+     * 다수의 스레드를 관리하기 위한 스레드풀 관리용 클래스
+  * 방법 1. 그 ThreadPoolTaskExecutor 를 CompletableFuture.supplyAsync(Supplier<U> supplier, Executor executor) 호출에 넣어서 비동기 동작 구현
+    * supplier 에 원하는 비동기 동작을 넣음
+  * 방법 2. 그 빈을 비동기 처리를 하고자 하는 메소드에 @Async 애노테이션을 붙이고 해당 ThreadPoolTaskExecutor 빈으로 설정
+    * 그리고 리턴은 CompletableFuture 로 하고 결과는 CompletableFuture.completedFuture(메소드 호출) 로 넣음
    
 ### supplyAsync 동작으로 보는 CompletableFuture 동작 
 추측성 내용도 있습니다. 틀리거나 정확한 내용이 확인 되시면 언제든지 수정 등을 해주시면 감사하겠습니다 ^^;
