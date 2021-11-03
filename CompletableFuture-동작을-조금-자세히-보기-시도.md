@@ -22,6 +22,7 @@
     * supplier 에 원하는 비동기 동작을 넣음
   * 방법 2. 그 빈을 비동기 처리를 하고자 하는 메소드에 @Async 애노테이션을 붙이고 해당 ThreadPoolTaskExecutor 빈으로 설정
     * 그리고 리턴은 CompletableFuture 로 하고 결과는 CompletableFuture.completedFuture(메소드 호출) 로 넣음
+    * 구글링하면 이 방법과 비슷한데 CompletableFuture 말고 AsyncResult(implements ListenableFuture)를 리턴하는 방식이 많이 보임
    
 ### supplyAsync 동작으로 보는 CompletableFuture 동작 
 추측성 내용도 있습니다. 틀리거나 정확한 내용이 확인 되시면 언제든지 수정 등을 해주시면 감사하겠습니다 ^^;
