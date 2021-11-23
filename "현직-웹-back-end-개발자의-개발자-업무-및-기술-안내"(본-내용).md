@@ -91,14 +91,15 @@
 
 ### 개발 지식 - 제 나름의 기준의 분류
 * 코딩할 때 쓰이는 내용들    
-    * 자바
+    * 자바 - 언어
         * 기본 중에 신경써야 하는 부분
         * Stream api
         * 람다 (함수형 프로그래밍)
-    * 스프링
+    * 스프링 - 프레임워크
         * controller, service, repository
         * 라이브러리
-    * 캐시
+    * 데이터
+        * database
         * couchbase
         * elastic (검색 엔진 겸)
         * 맴캐시
