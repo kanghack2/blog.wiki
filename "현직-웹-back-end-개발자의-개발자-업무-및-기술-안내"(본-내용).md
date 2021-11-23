@@ -278,6 +278,7 @@
 
     * 그림 그려서 설명하기. 혹은 PPT 등으로 미리 그려서 붙여 놓기.
 
+![](https://raw.githubusercontent.com/kanghack2/blog/main/Slide1.jpg)
 
     <br/><br/><br/><br/><br/><br/>
 
