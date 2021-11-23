@@ -118,7 +118,7 @@
         * git
         * intellij
         * gitkraken
-    * 티몬 서버 작업
+    * 서버 작업
         * controller - service - repository
         * 서비스 영역 및 서비스 로직 이해    
         * 자체 라이브러리
