@@ -105,7 +105,7 @@
         * 맴캐시
         * ehcache
 * 인프라 지식(네트워크)
-    * 티몬 서버 환경 구성
+    * 서버 환경 구성
         * NAT(Network Access Translation) 장비
         * 로드밸런서
             * 헬스체크
