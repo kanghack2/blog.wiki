@@ -101,7 +101,7 @@
         * 라이브러리
     * 캐시
         * couchbase
-        * elastic
+        * elastic (검색 엔진 겸)
         * 맴캐시
         * ehcache
 * 인프라 지식(네트워크)
