@@ -282,7 +282,7 @@
 
 ### 제가 이해하는 웹서비스가 동작하는 과정
 
-![](https://raw.githubusercontent.com/kanghack2/blog/main/Slide1.jpg)
+![](https://github.com/kanghack2/blog/blob/main/Request_to_Server.jpg?raw=true)
 
     <br/><br/><br/><br/><br/><br/>
 
