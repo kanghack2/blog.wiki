@@ -284,8 +284,8 @@
 
 ![](https://github.com/kanghack2/blog/blob/main/Request_to_Server.jpg?raw=true)
 
-    <br/><br/><br/><br/><br/><br/>
-
+    
+<br/><br/><br/><br/><br/><br/>
 
 ### 다뤄지지 않은 내용
 * Port 활용​
